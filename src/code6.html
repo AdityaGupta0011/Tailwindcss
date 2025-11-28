@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-blue-600">MySite</div>
+      <ul class="flex space-x-6 text-gray-700 font-medium">
+        <li><a href="#" class="hover:text-blue-500">Home</a></li>
+        <li><a href="#" class="hover:text-blue-500">About</a></li>
+        <li><a href="#" class="hover:text-blue-500">Contact</a></li>
+      </ul>
+
+
+      
+
+
+
+
+
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative bg-cover bg-center h-[400px] md:h-[500px]" style="background-image: url('https://source.unsplash.com/1600x900/?landscape');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center text-center px-4">
+      <div>
+        <h1 class="text-white text-4xl md:text-5xl font-bold mb-4">Welcome to MySite</h1>
+        <p class="text-white text-lg md:text-xl">Experience the world through visuals</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Section -->
+  <section class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <!-- Image 1 -->
+    <div class="overflow-hidden rounded-lg shadow-lg group">
+      <img src="https://source.unsplash.com/600x400/?travel" alt="Travel"
+           class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500" />
+    </div>
+
+    <!-- Image 2 -->
+    <div class="overflow-hidden rounded-lg shadow-lg group">
+      <img src="https://source.unsplash.com/600x400/?adventure" alt="Adventure"
+           class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500" />
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center">
+      <p class="text-sm">&copy; 2025 MySite. All rights reserved.</p>
+      <div class="mt-2 sm:mt-0 flex space-x-4 text-sm">
+        <a href="#" class="hover:text-blue-400">Privacy Policy</a>
+        <a href="#" class="hover:text-blue-400">Terms</a>
+        <a href="#" class="hover:text-blue-400">Support</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

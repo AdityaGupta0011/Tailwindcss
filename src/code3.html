@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car & Bike</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-500 bg-opacity-100">
+
+  <!-- Navbar -->
+  <nav class="bg-gray-900 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-blue-600">MySite</div>
+      <ul class="flex space-x-6 hover:text-white font-medium">
+        <li><a href="#" class="hover:text-white">Home</a></li>
+        <li><a href="#" class="hover:text-white">About</a></li>
+        <li><a href="#" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Image Grid -->
+  <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+    <!-- Image 1 -->
+    <div class="relative group overflow-hidden rounded-lg shadow-lg">
+      <img src="https://cdn.wallpapersafari.com/45/44/ZA8FSU.jpg" alt="Nature" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-300" />
+      <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+        <p class="text-white text-lg font-semibold">Beautiful Nature</p>
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="relative group overflow-hidden rounded-lg shadow-lg">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.lXOPf0662dPyWkESPmqA2QHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="City" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-300" />
+      <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+        <p class="text-white text-lg font-semibold">Modern City</p>
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div class="relative group overflow-hidden rounded-lg shadow-lg">
+      <img src="https://thumbs.dreamstime.com/z/robot-teaching-children-classroom-future-learning-ai-integration-futuristic-scene-features-teacher-instructing-group-320497387.jpg?w=992" alt="Tech" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-300" />
+      <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+        <p class="text-white text-lg font-semibold">Future Tech</p>
+      </div>
+    </div>
+
+  </div>
+
+   <!-- Fixed Hero Image with Text -->
+  <section class="relative h-[400px] sm:h-[500px] md:h-[600px]">
+    <img src="https://img.freepik.com/premium-photo/lamborghini-with-red-black-paint-job-background_796580-3432.jpg" alt="Hero Image"
+      class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col items-center justify-center text-center px-4">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Welcome to MySite</h1>
+      <p class="text-white text-lg md:text-xl">Discover beauty in every detail</p>
+    </div>
+  </section>
+
+  <!-- Image Grid -->
+  <section class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+    <!-- Image 1 -->
+    <div class="relative group overflow-hidden rounded-lg shadow-lg">
+      <img src="https://tse2.mm.bing.net/th/id/OIP._N0FcPwSWtuu0AIkO2IkBQHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Car"
+        class="w-full h-full object-cover transform group-hover:scale-110 transition duration-300" />
+      <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+        <p class="text-white text-lg font-semibold">Modern Car</p>
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="relative group overflow-hidden rounded-lg shadow-lg">
+      <img src="https://english.cdn.zeenews.com/sites/default/files/styles/zm_700x400/public/2022/09/24/1094368-xzl-14.jpg?im=Resize=(1280,720)" alt="Thar"
+        class="w-full h-full object-cover transform group-hover:scale-110 transition duration-300" />
+      <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+        <p class="text-white text-lg font-semibold">Thar</p>
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div class="relative group overflow-hidden rounded-lg shadow-lg">
+      <img src="https://images.news18.com/ibnlive/uploads/2019/12/66700_Svartpilen-250-2020.jpg?impolicy=website&width=640&height=480" alt="svartpilen Bike"
+        class="w-full h-full object-cover transform group-hover:scale-110 transition duration-300" />
+      <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+        <p class="text-white text-lg font-semibold">svartpilen Bike</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center">
+      <p class="text-sm">&copy; 2025 MySite. All rights reserved.</p>
+      <div class="mt-2 sm:mt-0 flex space-x-4 text-sm">
+        <a href="#" class="hover:text-blue-400">Privacy Policy</a>
+        <a href="#" class="hover:text-blue-400">Terms</a>
+        <a href="#" class="hover:text-blue-400">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html
